@@ -1,0 +1,6 @@
+{
+  "name": "LogKegiatan",
+  "description": "Aplikasi pencatatan jadwal kegiatan dan dokumentasi foto ber-timestamp WIB dengan rekap bulanan dan ekspor PDF A4.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
